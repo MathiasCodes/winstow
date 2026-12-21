@@ -7,6 +7,7 @@ Guidance for working on Winstow with Claude Code.
 - [README.md](README.md): setup, CLI usage, configuration, and local testing.
 - [docs/TECHNICAL_CONCEPT.md](docs/TECHNICAL_CONCEPT.md): intended behavior and edge cases.
 - [.github/workflows/ci.yml](.github/workflows/ci.yml): required checks and release size limit.
+- [.github/workflows/release.yml](.github/workflows/release.yml): releases through the shared `rust-release.yml` of `MathiasCodes/release-tools`, started by pushing a tag `v<version>`. Its asset names and ZIP layout are what the WinGet manifests in `winstow-packaging` rely on; do not change them.
 - [docs/STATIC_LINKING.md](docs/STATIC_LINKING.md): Windows runtime linking.
 
 ## Working on code

@@ -473,6 +473,17 @@ cargo test
 cargo test -- --ignored
 ```
 
+### Releasing
+
+Releases are built by the shared workflow of [release-tools](https://github.com/MathiasCodes/release-tools) (`.github/workflows/release.yml`). Commit the new version in `Cargo.toml`, `Cargo.lock` and `CHANGELOG.md` on `main`, then push a tag:
+
+```bash
+git tag -a v0.4.1 -m "Release 0.4.1"
+git push origin v0.4.1
+```
+
+The workflow checks that the tag matches the version, that `winstow --version` prints it, that the binary links the VC++ runtime statically and stays below 5 MB, and publishes `winstow-v<version>-windows-x64.zip`, `winstow.exe` and `SHA256SUMS`. The WinGet manifests are updated separately in `winstow-packaging`.
+
 ### Project Structure
 
 ```

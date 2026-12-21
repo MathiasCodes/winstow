@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Releases are built by the shared release workflow of [release-tools](https://github.com/MathiasCodes/release-tools); asset names and the ZIP layout are unchanged, and each release now also has a `SHA256SUMS` file
+
 ## [v0.4.0] - 2026-11-04
 
 ### Added
